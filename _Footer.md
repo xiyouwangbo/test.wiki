@@ -1,0 +1,1 @@
+What is the function of the wiki? I think it is an important document of the project for all the members.
